@@ -1,41 +1,32 @@
 {
     "advogados": {
-        "0": "RUDOLF SCHAITL",
-        "1": "JULIANA CAROLINA FRUTUOSO BIZARRIA",
-        "2": "JULIANA CAROLINA FRUTUOSO BIZARRIA",
-        "3": "SEVERINO DO RAMO CHAVES DE LIMA",
-        "4": "SEVERINO DO RAMO CHAVES DE LIMA",
-        "5": "MARCIO CASTRO KAIK SIQUEIRA",
-        "6": "MARCIO CASTRO KAIK SIQUEIRA",
-        "7": "SERGIO HENRIQUE DE OLIVEIRA GOMES",
-        "8": "SERGIO HENRIQUE DE OLIVEIRA GOMES",
-        "9": "RUDOLF SCHAITL"
+        "presidencia": "MARINA PIANARO ANGELO SCHLENERT",
+        "orgao especial": "ANA REGINA MARQUES BRANDAO",
+        "01 turma": "JOANA ANGELICA CORREA ALENCASTRO",
+        "02 turma": "EDUARDO ALEXANDRE PIVA",
+        "03 turma": "RENATO DE ALMEIDA GENTIL",
+        "04 turma": "ANA REGINA MARQUES BRANDAO",
+        "05 turma": "VALDIRENE PINHEIRO",
+        "06 turma": "TULIO TITO PELLEGRINI",
+        "07 turma": "ALINE REGINA DA CUNHA",
+        "08 turma": "PAULO CESAR TEIXEIRA FILHO",
+        "subsecao i especializ dissidios individuais": "ANA REGINA MARQUES BRANDAO",
+        "subsecao ii especiali dissidios individuais": "MONICA CERQUEIRA LOPES"
     },
-    "advogados_adest": [
-        "ANNA LUIZA LUNA MONTENEGRO STRAATMANN",
-        "CRISTIANO KINCHESKI",
-        "LUIS NEI GONCALVES SILVA JUNIOR",
-        "MARLYN LUCIA DIAS TOSATTI",
-        "MAURICIO VELOSO QUEIROZ",
-        "RAFAEL MARTINS PINTO DA SILVA"
-    ],
-    "advogados_adrec_6": [
-        "MAURICIO SCHMIDT RICARTE",
-        "ADEMARIS MARIA ANDRADE MACIEL",
-        "SEVERINO DO RAMO CHAVES DE LIMA",
-        "MARCIO CASTRO KAIK SIQUEIRA",
-        "SERGIO HENRIQUE DE OLIVEIRA GOMES",
-        "ANDREA GONCALVES OLIVA ITACARAMBI"
-    ],
-    "advogados_adrec_todos": [
-        "MAURICIO SCHMIDT RICARTE",
-        "ADEMARIS MARIA ANDRADE MACIEL",
-        "SEVERINO DO RAMO CHAVES DE LIMA",
-        "MARCIO CASTRO KAIK SIQUEIRA",
-        "SERGIO HENRIQUE DE OLIVEIRA GOMES",
-        "ANDREA GONCALVES OLIVA ITACARAMBI",
-        "RODNEY ROSSI SANTOS"
-    ],
+    "advogados_sindicato": {
+        "presidencia": "MONICA CERQUEIRA LOPES",
+        "orgao especial": "MONICA CERQUEIRA LOPES",
+        "01 turma": "MARCELO LIMA CORREA",
+        "02 turma": "MARCELO LIMA CORREA",
+        "03 turma": "PRISCILLA HORTA DO NASCIMENTO",
+        "04 turma": "PRISCILLA HORTA DO NASCIMENTO",
+        "05 turma": "THIAGO BORGES RIBEIRO FERNANDEZ",
+        "06 turma": "THIAGO BORGES RIBEIRO FERNANDEZ",
+        "07 turma": "LUIGI MORELLI",
+        "08 turma": "LUIGI MORELLI",
+        "subsecao i especializ dissidios individuais": "PEDRO HENRIQUE LAZARO SANTIM",
+        "subsecao ii especiali dissidios individuais": "MONICA CERQUEIRA LOPES"
+    },
     "variacoes_bb": [
         "BANCO DO BRASIL SA.",
         "BANCO DOBRASIL S/A",
@@ -72,9 +63,10 @@
         "BANCO DO BRASIL S.A",
         "BANCODO BRASIL S/A",
         "BANCO DO BRASIL S.A,",
-        "BB ADMINISTRADORA DE CONSÓRCIOS S",
-        "BB.LEASING S.A.ARRENDAMENTO MERCANTIL",
-        "BB ADMINISTRADORA DE CARTÕES DE CRÉDITO S/A"
+        "BANCO NOSSA CAIXA S.A.",
+        "BANCO NOSSA CAIXA S A",
+        "BANCO NOSSA CAIXA SA",
+        "BB ADMINISTRADORA DE CONSORCIOS S.A."
     ],
     "blacklist_variacoes_bb": [
         "CAIXA DE PREVIDENCIA",
